@@ -1,5 +1,5 @@
 # Installing RabbitMQ on Ubuntu Server
-This script automates the installation of RabbitMQ on an Ubuntu server, ensuring all necessary dependencies and configurations are handled. It sets up the necessary repositories, installs Erlang, and finally installs RabbitMQ.
+This script shows the installation of RabbitMQ on an Ubuntu server, ensuring all necessary dependencies and configurations are handled. It sets up the necessary repositories, installs Erlang, and finally installs RabbitMQ.
 ## Install essential dependencies
 ```bash
 sudo apt-get update -y
